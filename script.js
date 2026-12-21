@@ -34,3 +34,13 @@ document.querySelectorAll("[data-copy]").forEach((btn) => {
     } catch (_) { /* clipboard unavailable: leave as is */ }
   });
 });
+
+// Mobile / narrow screens: colour the project shot of the row in the middle of the screen
+const inlineShots = window.matchMedia("(hover: none), (max-width: 860px)");
+const rows = document.querySelectorAll(".project-row");
+if ("IntersectionObserver" in window && rows.length) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => e.target.classList.toggle("is-inview", e.isIntersecting && inlineShots.matches));
+  }, { rootMargin: "-40% 0px -40% 0px" });
+  rows.forEach((row) => io.observe(row));
+}

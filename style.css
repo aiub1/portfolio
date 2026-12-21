@@ -588,11 +588,28 @@ a:focus-visible, button:focus-visible {
 .project-row:hover .project-title { transform: translateX(var(--nudge-x)); }
 .project-row:hover .project-go { transform: translate(var(--nudge-x), calc(var(--nudge-x) * -1)); }
 
-@media (hover: hover) {
+@media (hover: hover) and (min-width: 861px) {
   .project-row:hover .project-peek { opacity: 1; transform: translateY(-50%) rotate(3deg) scale(1); }
 }
-@media (hover: none) {
-  .project-peek { display: none; }
+
+/* Touch screens and narrow windows: no hover to peek, so the shot sits in
+   the row as a proof print — grey at rest, colour once the row reaches the
+   middle of the screen (script.js toggles .is-inview). */
+@media (hover: none), (max-width: 860px) {
+  .project-peek,
+  .project-row:hover .project-peek {
+    position: static;
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-top: var(--space-3);
+    opacity: 1;
+    transform: none;
+    box-shadow: none;
+    filter: grayscale(1) contrast(1.05);
+    transition: filter var(--dur-med) var(--ease-out);
+  }
+  .project-row.is-inview .project-peek { filter: none; }
+  .project-row.is-inview { color: var(--accent-text); }
 }
 
 .work-hint {
@@ -600,7 +617,7 @@ a:focus-visible, button:focus-visible {
   color: var(--fg-muted);
   margin: var(--space-4) 0 0;
 }
-@media (hover: none) { .work-hint { display: none; } }
+@media (hover: none), (max-width: 860px) { .work-hint { display: none; } }
 
 /* ---------- Experience ---------- */
 
