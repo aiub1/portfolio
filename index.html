@@ -5,302 +5,366 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>João Aiub Ribeiro — Full Stack Developer</title>
 <meta name="description" content="Portfolio of João Aiub Ribeiro, Full Stack Developer with a backend focus, working with Node.js, TypeScript, NestJS, SQL and LLM/RAG.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23E2632F%22/><text x=%2250%22 y=%2270%22 font-size=%2260%22 font-family=%22sans-serif%22 font-weight=%22900%22 fill=%22%23FBF6E9%22 text-anchor=%22middle%22>A</text></svg>">
+<meta name="theme-color" content="#0E0D0B">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" hreflang="pt-BR" href="pt.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="nav">
-  <a href="#top" class="brand">
-    <span class="brand-mark">A</span>
-    <span class="brand-word">AIUB</span>
-  </a>
-  <div class="nav-right">
-    <div class="lang-switch">
-      <span class="lang-current">EN</span>
-      <span class="lang-sep">/</span>
-      <a href="pt.html">PT-BR</a>
+<header class="site-header">
+  <a href="#top" class="brand" aria-label="AIUB, back to top">AIUB<sup aria-hidden="true">®</sup></a>
+  <nav class="site-nav" aria-label="Primary">
+    <a class="nav-link mono" href="#work">Work</a>
+    <a class="nav-link mono" href="#experience">Experience</a>
+    <a class="nav-link mono" href="#stack">Stack</a>
+    <a class="nav-link mono" href="#contact">Contact</a>
+  </nav>
+  <div class="header-right">
+    <span class="clock mono" data-clock="Brazil">Brazil</span>
+    <div class="lang-switch mono">
+      <span aria-current="true">EN</span>
+      <span class="lang-sep" aria-hidden="true">/</span>
+      <a href="pt.html" hreflang="pt-BR" lang="pt-BR">PT-BR</a>
     </div>
-    <a class="nav-link" href="https://github.com/aiub1" target="_blank" rel="noopener">GITHUB <span class="arrow">↗︎</span></a>
   </div>
 </header>
 
 <main>
 
-  <section id="top" class="hero">
-    <div class="hero-text">
-      <p class="eyebrow">Full Stack Developer · Backend focus · São José dos Pinhais · Brazil</p>
-      <h1 class="hero-name">
-        JOÃO AIUB<br><span class="accent-ink">RIBEIRO</span>
-      </h1>
-      <p class="hero-arabic" dir="rtl" lang="ar">أيوب</p>
-      <p class="hero-desc">
-        Full stack developer with a backend focus. I build, maintain and evolve corporate systems —
-        ERP, CRM, a learning platform and third-party integrations — for international logistics,
-        with Node.js, TypeScript, AdonisJS and SQL Server. Recent projects use NestJS, PostgreSQL, Go, Python
-        and Next.js, with facial recognition and LLM/RAG. In my free time, browser games, like
-        <a class="inline-link" href="https://gecko-html.vercel.app" target="_blank" rel="noopener">Gecko</a>.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-solid" href="#projects">View projects <span class="arrow">→</span></a>
-        <a class="btn btn-outline" href="https://www.linkedin.com/in/joao-aiub-ribeiro-6a6522212/?locale=en-US" target="_blank" rel="noopener">LinkedIn</a>
+  <section id="top" class="hero" data-theme="paper">
+    <div class="reg-marks" aria-hidden="true">
+      <svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor"/><path d="M11 0v22M0 11h22" stroke="currentColor"/></svg>
+      <svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor"/><path d="M11 0v22M0 11h22" stroke="currentColor"/></svg>
+      <svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor"/><path d="M11 0v22M0 11h22" stroke="currentColor"/></svg>
+      <svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor"/><path d="M11 0v22M0 11h22" stroke="currentColor"/></svg>
+    </div>
+
+    <div class="wrap hero-top">
+      <div class="proof-line mono">
+        <span>Build proof Nº 2026</span>
+        <span><span class="proof-arabic" lang="ar" dir="rtl">أيوب</span>@joao_aiub</span>
+        <span>São José dos Pinhais · Brazil</span>
+      </div>
+      <div class="hero-status">
+        <span class="status-pill mono"><span class="status-dot" aria-hidden="true"></span>Open to opportunities</span>
+      </div>
+      <h1 class="mega misreg"><span class="visually-hidden">João Aiub Ribeiro — </span>AIUB</h1>
+    </div>
+
+    <div class="wrap hero-grid" id="about">
+      <div>
+        <p class="statement">I'm <b>João Aiub</b>, a full stack developer with a <mark>backend</mark> focus. I build the part of the product you <b>don't see</b>.</p>
+        <p class="lead">
+          I build, maintain and evolve corporate systems — ERP, CRM, a learning platform and third-party
+          integrations — for international logistics, with Node.js, TypeScript, AdonisJS and SQL Server.
+          Recent projects use NestJS, PostgreSQL, Go, Python and Next.js, with facial recognition and LLM/RAG.
+          In my free time, browser games, like
+          <a class="inline-link" href="https://gecko-html.vercel.app" target="_blank" rel="noopener">Gecko</a>.
+        </p>
+        <p class="eyebrow">What I do</p>
+        <div class="tags">
+          <span class="tag tag-fill">Backend &amp; APIs</span>
+          <span class="tag tag-fill">Integrations</span>
+          <span class="tag">ERP &amp; CRM</span>
+          <span class="tag">LLM / RAG</span>
+          <span class="tag">SQL</span>
+          <span class="tag">WordPress</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#work">See the work <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/joao-aiub-ribeiro-6a6522212/?locale=en-US" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="polaroids">
+        <figure class="polaroid polaroid-front">
+          <img src="assets/portrait.jpg" alt="Photo of João Aiub at his graduation, wearing a gown" width="800" height="800">
+          <figcaption>AIUB · full stack dev</figcaption>
+        </figure>
       </div>
     </div>
-
-    <figure class="hero-figure">
-      <img src="assets/hero-desk.jpg" alt="Illustration of João working on a laptop, with a sun and a plant around him">
-      <figcaption>Void.CO · full stack dev</figcaption>
-    </figure>
   </section>
 
-  <section class="section" id="experience">
-    <div class="section-head">
-      <h2>Experience</h2>
-      <span class="section-index">(A) / Professional</span>
+  <div class="marquee" data-theme="accent">
+    <div class="marquee-track">
+      <ul class="marquee-row">
+        <li>Backend</li><li>APIs</li><li>Integrations</li><li>Node.js</li><li>TypeScript</li><li>SQL</li><li>LLM / RAG</li>
+      </ul>
+      <ul class="marquee-row" aria-hidden="true">
+        <li>Backend</li><li>APIs</li><li>Integrations</li><li>Node.js</li><li>TypeScript</li><li>SQL</li><li>LLM / RAG</li>
+      </ul>
     </div>
+  </div>
 
-    <ol class="timeline">
-      <li class="timeline-item">
-        <div class="timeline-when">2026 — present</div>
-        <div class="timeline-body">
-          <h3>Full Stack Developer · freelance</h3>
-          <p class="timeline-org">Void.CO Agency</p>
-          <ul class="work-list">
-            <li><strong>CCM Solar.</strong> Migration of the corporate website from Astro to WordPress with a custom theme: around 80 pages in three languages, keeping the URLs, the design and the RD Station lead capture. PHP, WordPress, Docker.</li>
-            <li><strong>KOJI Ingeniería.</strong> Corporate website in three languages for an engineering company in Paraguay, from design to launch, with a custom WordPress theme.</li>
-          </ul>
-          <div class="tags">
-            <span>WordPress</span><span>PHP</span><span>Docker</span>
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Work</h2>
+        <span class="section-index mono">(A) / 07 projects</span>
+      </div>
+
+      <ul class="project-list">
+        <li>
+          <div class="project-row">
+            <span class="project-index mono">PRJ-001</span>
+            <span class="project-main">
+              <span class="project-title">iNext</span>
+              <span class="project-desc">Corporate ERP for international logistics, built and maintained at Next Shipping. AdonisJS/TypeScript API with logistics processes, an operational activity dashboard with task dependencies and monitored fields, client follow-ups and template e-mails, PDF documents, integration with the HeadCargo ERP on SQL Server, Keycloak auth with role-based permissions and a worker for integration events.</span>
+            </span>
+            <span class="project-meta mono">AdonisJS · Next Shipping</span>
+            <span class="project-go" aria-hidden="true"></span>
+            <img class="project-peek" src="assets/screens/inext.jpg" alt="" loading="lazy">
           </div>
-        </div>
-      </li>
-      <li class="timeline-item">
-        <div class="timeline-when">Jan 2022 — Sep 2026</div>
-        <div class="timeline-body">
-          <h3>Full Stack Developer · backend focus</h3>
-          <p class="timeline-org">Next Shipping Logística Internacional · São José dos Pinhais, PR</p>
-          <p>Development, maintenance and evolution of the company's core systems, from new features through to the support of business-critical applications.</p>
-          <ul class="work-list">
-            <li><strong>Corporate ERP.</strong> New features, business rules, REST APIs, MySQL modelling and maintenance, bug fixing and performance work. AdonisJS, TypeScript, MySQL, Edge.</li>
-            <li><strong>Corporate CRM.</strong> Features and maintenance for the commercial and operations teams, integration between internal systems, bug fixing and process optimisation. AdonisJS, TypeScript, MySQL, Edge.</li>
-            <li><strong>NIA (AI assistant).</strong> LLM and RAG assistant for questions about sea and air freight operating procedures, integrated with HR workflows in Zeev, sending information by email and WhatsApp.</li>
-            <li><strong>Next Academy (LMS).</strong> Courses and modules, REST APIs, React front-end work, continuous evolution and integration with the authentication system. MongoDB, Mongoose, React, TypeScript.</li>
-            <li><strong>HeadCargo (third-party ERP).</strong> Support, evolutive maintenance and customisation of the system, all written in T-SQL — its native language for extending the platform: complex queries, stored procedures, views and functions on SQL Server, plus database performance analysis.</li>
-            <li><strong>Tariff Migrator.</strong> Automated migration of tariff tables into HeadCargo. Node.js, TypeScript, SQL Server, MySQL, AWS S3.</li>
-          </ul>
-          <div class="tags">
-            <span>Node.js</span><span>TypeScript</span><span>AdonisJS</span><span>React</span><span>MongoDB</span><span>MySQL</span><span>SQL Server</span><span>T-SQL</span><span>AWS S3</span><span>LLM / RAG</span>
+        </li>
+        <li>
+          <div class="project-row">
+            <span class="project-index mono">PRJ-002</span>
+            <span class="project-main">
+              <span class="project-title">HeadCargo</span>
+              <span class="project-desc">Third-party freight forwarding ERP, customised in T-SQL on SQL Server: validation blocks that enforce business rules on its screens, triggers, scheduled jobs, functions and stored procedures, views and reports for BI and finance, data sources for invoices and documents, e-mail templates for tasks, and integrations with Salesforce, Zeev and Prime through auxiliary tables.</span>
+            </span>
+            <span class="project-meta mono">T-SQL · Third-party ERP</span>
+            <span class="project-go" aria-hidden="true"></span>
+            <img class="project-peek" src="assets/screens/headcargo.jpg" alt="" loading="lazy">
           </div>
-        </div>
-      </li>
-    </ol>
+        </li>
+        <li>
+          <a class="project-row" href="https://aiub1.github.io/vela-gallery-demo/" target="_blank" rel="noopener">
+            <span class="project-index mono">PRJ-003</span>
+            <span class="project-main">
+              <span class="project-title">Vela Gallery</span>
+              <span class="project-desc">Demo of my photo gallery with facial recognition, built for a volunteer organisation with Go, Python/FastAPI, Next.js and Supabase: sessions, photo viewer, downloads and an admin panel.</span>
+            </span>
+            <span class="project-meta mono">Next.js · Demo</span>
+            <span class="project-go arrow" aria-hidden="true">↗</span>
+            <img class="project-peek" src="assets/screens/vela.jpg" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="project-row" href="https://www.ccmsolar.com.br/" target="_blank" rel="noopener">
+            <span class="project-index mono">PRJ-004</span>
+            <span class="project-main">
+              <span class="project-title">CCM Solar</span>
+              <span class="project-desc">Migration from Astro to WordPress with a custom theme: around 80 pages in three languages, keeping the URLs, the design and the RD Station lead capture.</span>
+            </span>
+            <span class="project-meta mono">WordPress · Void.CO</span>
+            <span class="project-go arrow" aria-hidden="true">↗</span>
+            <img class="project-peek" src="assets/screens/ccm-solar.jpg" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="project-row" href="https://kojiingenieria.com/" target="_blank" rel="noopener">
+            <span class="project-index mono">PRJ-005</span>
+            <span class="project-main">
+              <span class="project-title">KOJI Ingeniería</span>
+              <span class="project-desc">Website in three languages for an engineering company in Paraguay, from design to launch, with a custom WordPress theme.</span>
+            </span>
+            <span class="project-meta mono">WordPress · Void.CO</span>
+            <span class="project-go arrow" aria-hidden="true">↗</span>
+            <img class="project-peek" src="assets/screens/koji.jpg" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="project-row" href="https://gecko-html.vercel.app" target="_blank" rel="noopener">
+            <span class="project-index mono">PRJ-006</span>
+            <span class="project-main">
+              <span class="project-title">Gecko</span>
+              <span class="project-desc">2D upscrolling platformer: help the enchanted gecko climb through scenarios all the way to the Divine Apple.</span>
+            </span>
+            <span class="project-meta mono">Game · Vercel</span>
+            <span class="project-go arrow" aria-hidden="true">↗</span>
+            <img class="project-peek" src="assets/screens/gecko.jpg" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="project-row" href="https://aiub1.github.io/jogo_da_velha/" target="_blank" rel="noopener">
+            <span class="project-index mono">PRJ-007</span>
+            <span class="project-main">
+              <span class="project-title">Tic-Tac-Toe</span>
+              <span class="project-desc">Local two-player X's and O's duel, with a scoreboard and quick reset — plain HTML, CSS and JS.</span>
+            </span>
+            <span class="project-meta mono">Game · GitHub Pages</span>
+            <span class="project-go arrow" aria-hidden="true">↗</span>
+            <img class="project-peek" src="assets/screens/tictactoe.jpg" alt="" loading="lazy">
+          </a>
+        </li>
+      </ul>
+      <p class="work-hint mono">Hover a row to peek</p>
+    </div>
+  </section>
+
+  <section class="section section-raised" id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Experience</h2>
+        <span class="section-index mono">(B) / Professional</span>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline-item">
+          <div class="timeline-when mono">2026 — present</div>
+          <div class="timeline-body">
+            <h3>Full Stack Developer · freelance</h3>
+            <p class="timeline-org mono">Void.CO Agency</p>
+            <ul class="work-list">
+              <li><strong>CCM Solar.</strong> Migration of the corporate website from Astro to WordPress with a custom theme: around 80 pages in three languages, keeping the URLs, the design and the RD Station lead capture. PHP, WordPress, Docker.</li>
+              <li><strong>KOJI Ingeniería.</strong> Corporate website in three languages for an engineering company in Paraguay, from design to launch, with a custom WordPress theme.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">WordPress</span><span class="tag">PHP</span><span class="tag">Docker</span>
+            </div>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-when mono">Jan 2022 — Sep 2026</div>
+          <div class="timeline-body">
+            <h3>Full Stack Developer · backend focus</h3>
+            <p class="timeline-org mono">Next Shipping Logística Internacional · São José dos Pinhais, PR</p>
+            <p>Development, maintenance and evolution of the company's core systems, from new features through to the support of business-critical applications.</p>
+            <ul class="work-list">
+              <li><strong>Corporate ERP.</strong> New features, business rules, REST APIs, MySQL modelling and maintenance, bug fixing and performance work. AdonisJS, TypeScript, MySQL, Edge.</li>
+              <li><strong>Corporate CRM.</strong> Features and maintenance for the commercial and operations teams, integration between internal systems, bug fixing and process optimisation. AdonisJS, TypeScript, MySQL, Edge.</li>
+              <li><strong>NIA (AI assistant).</strong> LLM and RAG assistant for questions about sea and air freight operating procedures, integrated with HR workflows in Zeev, sending information by email and WhatsApp.</li>
+              <li><strong>Next Academy (LMS).</strong> Courses and modules, REST APIs, React front-end work, continuous evolution and integration with the authentication system. MongoDB, Mongoose, React, TypeScript.</li>
+              <li><strong>HeadCargo (third-party ERP).</strong> Support, evolutive maintenance and customisation of the system, all written in T-SQL — its native language for extending the platform: complex queries, stored procedures, views and functions on SQL Server, plus database performance analysis.</li>
+              <li><strong>Tariff Migrator.</strong> Automated migration of tariff tables into HeadCargo. Node.js, TypeScript, SQL Server, MySQL, AWS S3.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Node.js</span><span class="tag">TypeScript</span><span class="tag">AdonisJS</span><span class="tag">React</span><span class="tag">MongoDB</span><span class="tag">MySQL</span><span class="tag">SQL Server</span><span class="tag">T-SQL</span><span class="tag">AWS S3</span><span class="tag">LLM / RAG</span>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </div>
   </section>
 
   <section class="section" id="stack">
-    <div class="section-head">
-      <h2>Stack</h2>
-      <span class="section-index">(B) / Tools</span>
-    </div>
-
-    <div class="stack-grid">
-      <div class="card">
-        <h3 class="card-label">Languages</h3>
-        <div class="tags"><span>TypeScript</span><span>JavaScript</span><span>SQL / T-SQL</span><span>Python</span><span>Go</span><span>PHP</span></div>
-      </div>
-      <div class="card">
-        <h3 class="card-label">Frameworks</h3>
-        <div class="tags"><span>Node.js</span><span>NestJS</span><span>AdonisJS</span><span>Express.js</span><span>Prisma</span><span>React</span><span>Next.js</span><span>FastAPI</span></div>
-      </div>
-      <div class="card">
-        <h3 class="card-label">Databases</h3>
-        <div class="tags"><span>SQL Server</span><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Supabase</span></div>
-      </div>
-      <div class="card">
-        <h3 class="card-label">Tools</h3>
-        <div class="tags"><span>Git</span><span>Swagger</span><span>Keycloak</span><span>n8n</span><span>WordPress</span></div>
-      </div>
-      <div class="card">
-        <h3 class="card-label">Cloud &amp; infrastructure</h3>
-        <div class="tags"><span>Docker</span><span>GitHub Actions</span><span>AWS S3</span><span>Cloudflare R2</span><span>Fly.io</span><span>OpenTofu</span></div>
-      </div>
-      <div class="card">
-        <h3 class="card-label">AI &amp; data</h3>
-        <div class="tags"><span>LLM / RAG</span><span>InsightFace</span><span>pgvector</span></div>
-      </div>
-      <div class="card">
-        <h3 class="card-label">Learning</h3>
-        <p class="card-text">C#, .NET, Java</p>
-      </div>
-      <div class="card">
-        <h3 class="card-label">Focus</h3>
-        <p class="card-text">REST &amp; SOAP APIs · Data science &amp; ML · System architecture · Database modelling · System integration · ERP &amp; CRM · Problem solving · Continuous learning</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="education">
-    <div class="section-head">
-      <h2>Education &amp; Academic</h2>
-      <span class="section-index">(C) / Education &amp; publication</span>
-    </div>
-
-    <div class="grid-2">
-      <div class="card">
-        <h3 class="card-label">Education</h3>
-        <div class="edu-item">
-          <p class="edu-title">Postgraduate, Data Science</p>
-          <p class="edu-meta">2025 – 2026</p>
-        </div>
-        <div class="edu-item">
-          <p class="edu-title">BSc, Software Engineering</p>
-          <p class="edu-meta">Faculdade da Indústria Afonso Pena · 2022 – 2025</p>
-        </div>
-        <div class="edu-item">
-          <p class="edu-title">Technical, Systems Development</p>
-          <p class="edu-meta">SENAI Afonso Pena · 2019 – 2020</p>
-        </div>
-        <div class="edu-item">
-          <p class="edu-title">Secondary education</p>
-          <p class="edu-meta">SESI Afonso Pena · 2019 – 2021</p>
-        </div>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Stack</h2>
+        <span class="section-index mono">(C) / Tools</span>
       </div>
 
-      <div class="card">
-        <h3 class="card-label">University projects</h3>
-        <p class="card-text">Projects carried out inside large industrial companies — <strong>Volkswagen, Renault and Volvo Financial Services</strong> — covering integrations for internal process follow-ups, access management systems, data analysis with data science and data lake administration.</p>
-        <hr class="card-sep">
-        <h3 class="card-label">Publication</h3>
-        <p class="pub-title">The Influence of Data Democracy on Organizational Agility</p>
-        <p class="edu-meta">Revista Inova Mais · v. 5, n. 1 · 2024</p>
-        <p class="pub-desc">A case study on how data democratization impacts the agility of a financial services company.</p>
+      <div class="stack-grid">
+        <div class="card">
+          <h3 class="card-label">Languages</h3>
+          <div class="tags"><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">SQL / T-SQL</span><span class="tag">Python</span><span class="tag">Go</span><span class="tag">PHP</span></div>
+        </div>
+        <div class="card">
+          <h3 class="card-label">Frameworks</h3>
+          <div class="tags"><span class="tag">Node.js</span><span class="tag">NestJS</span><span class="tag">AdonisJS</span><span class="tag">Express.js</span><span class="tag">Prisma</span><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">FastAPI</span></div>
+        </div>
+        <div class="card">
+          <h3 class="card-label">Databases</h3>
+          <div class="tags"><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">Supabase</span></div>
+        </div>
+        <div class="card">
+          <h3 class="card-label">Tools</h3>
+          <div class="tags"><span class="tag">Git</span><span class="tag">Swagger</span><span class="tag">Keycloak</span><span class="tag">n8n</span><span class="tag">WordPress</span></div>
+        </div>
+        <div class="card">
+          <h3 class="card-label">Cloud &amp; infrastructure</h3>
+          <div class="tags"><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">AWS S3</span><span class="tag">Cloudflare R2</span><span class="tag">Fly.io</span><span class="tag">OpenTofu</span></div>
+        </div>
+        <div class="card">
+          <h3 class="card-label">AI &amp; data</h3>
+          <div class="tags"><span class="tag">LLM / RAG</span><span class="tag">InsightFace</span><span class="tag">pgvector</span></div>
+        </div>
+        <div class="card">
+          <h3 class="card-label">Learning</h3>
+          <p class="card-text">C#, .NET, Java</p>
+        </div>
+        <div class="card">
+          <h3 class="card-label">Focus</h3>
+          <p class="card-text">REST &amp; SOAP APIs · Data science &amp; ML · System architecture · Database modelling · System integration · ERP &amp; CRM · Problem solving · Continuous learning</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="projects">
-    <div class="section-head">
-      <h2>Projects</h2>
-      <span class="section-index">(D) / 06 active</span>
-    </div>
+  <section class="section section-raised" id="education">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Education</h2>
+        <span class="section-index mono">(D) / Education &amp; publication</span>
+      </div>
 
-    <div class="projects-grid">
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="card-label">Education</h3>
+          <div class="edu-item">
+            <p class="edu-title">Postgraduate, Data Science</p>
+            <p class="edu-meta">2025 – 2026</p>
+          </div>
+          <div class="edu-item">
+            <p class="edu-title">BSc, Software Engineering</p>
+            <p class="edu-meta">Faculdade da Indústria Afonso Pena · 2022 – 2025</p>
+          </div>
+          <div class="edu-item">
+            <p class="edu-title">Technical, Systems Development</p>
+            <p class="edu-meta">SENAI Afonso Pena · 2019 – 2020</p>
+          </div>
+          <div class="edu-item">
+            <p class="edu-title">Secondary education</p>
+            <p class="edu-meta">SESI Afonso Pena · 2019 – 2021</p>
+          </div>
+        </div>
 
-      <a class="project-card" href="https://aiub1.github.io/vela-gallery-demo/" target="_blank" rel="noopener">
-        <div class="project-media">
-          <span class="chip">Next.js</span>
-          <img src="assets/project-vela.jpg" alt="Illustration of framed event photos hung on a string above an orange camera and a potted plant">
+        <div class="card">
+          <h3 class="card-label">University projects</h3>
+          <p class="card-text">Projects carried out inside large industrial companies — <strong>Volkswagen, Renault and Volvo Financial Services</strong> — covering integrations for internal process follow-ups, access management systems, data analysis with data science and data lake administration.</p>
+          <hr class="card-sep">
+          <h3 class="card-label">Publication</h3>
+          <p class="pub-title">The Influence of Data Democracy on Organizational Agility</p>
+          <p class="edu-meta">Revista Inova Mais · v. 5, n. 1 · 2024</p>
+          <p class="pub-desc">A case study on how data democratization impacts the agility of a financial services company.</p>
         </div>
-        <div class="project-body">
-          <h3>Vela Gallery</h3>
-          <p class="project-sub">Demo · GitHub Pages</p>
-          <p>Demo of my photo gallery with facial recognition, built for a volunteer organisation with Go, Python/FastAPI, Next.js and Supabase. The demo shows the interface: sessions, photo viewer, downloads and an admin panel.</p>
-          <span class="project-link">View demo <span class="arrow">→</span></span>
-        </div>
-      </a>
-
-      <a class="project-card" href="https://www.ccmsolar.com.br/" target="_blank" rel="noopener">
-        <div class="project-media">
-          <span class="chip">WordPress</span>
-          <img src="assets/project-ccm-solar.jpg" alt="Illustration of a house with solar panels on the roof and in the garden, under a bright sun">
-        </div>
-        <div class="project-body">
-          <h3>CCM Solar</h3>
-          <p class="project-sub">Corporate website · Void.CO</p>
-          <p>Migration from Astro to WordPress with a custom theme: around 80 pages in three languages, keeping the URLs, the design and the RD Station lead capture.</p>
-          <span class="project-link">Visit site <span class="arrow">→</span></span>
-        </div>
-      </a>
-
-      <a class="project-card" href="https://kojiingenieria.com/" target="_blank" rel="noopener">
-        <div class="project-media">
-          <span class="chip">WordPress</span>
-          <img src="assets/project-koji.jpg" alt="Illustration of a building under construction next to a crane, with a blueprint and a hard hat on the ground">
-        </div>
-        <div class="project-body">
-          <h3>KOJI Ingeniería</h3>
-          <p class="project-sub">Corporate website · Void.CO</p>
-          <p>Website in three languages for an engineering company in Paraguay, from design to launch, with a custom WordPress theme.</p>
-          <span class="project-link">Visit site <span class="arrow">→</span></span>
-        </div>
-      </a>
-
-      <a class="project-card" href="https://gecko-html.vercel.app" target="_blank" rel="noopener">
-        <div class="project-media">
-          <span class="chip">JavaScript</span>
-          <img src="assets/project-gecko.jpg" alt="Illustration of a green gecko on a leaf, from the Jumping Gecko game">
-        </div>
-        <div class="project-body">
-          <h3>Gecko</h3>
-          <p class="project-sub">Game · Vercel</p>
-          <p>2D upscrolling platformer: help the enchanted gecko climb through scenarios all the way to the Divine Apple.</p>
-          <span class="project-link">Play <span class="arrow">→</span></span>
-        </div>
-      </a>
-
-      <a class="project-card" href="https://aiub1.github.io/jogo_da_velha/" target="_blank" rel="noopener">
-        <div class="project-media">
-          <span class="chip">JavaScript</span>
-          <img src="assets/project-tictactoe.jpg" alt="Illustration of a hand-drawn tic-tac-toe board with orange X and blue O">
-        </div>
-        <div class="project-body">
-          <h3>Tic-Tac-Toe</h3>
-          <p class="project-sub">Game · GitHub Pages</p>
-          <p>Local two-player X's and O's duel, with a scoreboard and quick reset — plain HTML, CSS and JS.</p>
-          <span class="project-link">Play <span class="arrow">→</span></span>
-        </div>
-      </a>
-
-      <a class="project-card" href="https://github.com/aiub1/cat_simulator" target="_blank" rel="noopener">
-        <div class="project-media">
-          <span class="chip">Projects</span>
-          <img src="assets/project-cat.jpg" alt="Illustration of an orange cat sitting in a room with plants and a moonlit window">
-        </div>
-        <div class="project-body">
-          <h3>Cat Simulator</h3>
-          <p class="project-sub">Coursework · Game Dev</p>
-          <p>Built for the Game Development course, 8th term of my Software Engineering degree.</p>
-          <span class="project-link">View on GitHub <span class="arrow">→</span></span>
-        </div>
-      </a>
-
+      </div>
     </div>
   </section>
 
-  <section class="section" id="connect">
-    <div class="section-head">
-      <h2>Connect</h2>
-      <span class="section-index">(E) / Contact</span>
-    </div>
+  <section class="section" id="contact" data-theme="paper">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Let's talk</h2>
+        <span class="section-index mono">(E) / Contact</span>
+      </div>
 
-    <div class="grid-4">
-      <a class="contact-card" href="https://github.com/aiub1" target="_blank" rel="noopener">
-        <span class="contact-title">GitHub<span class="arrow">↗︎</span></span>
-        <span class="contact-meta">github.com/aiub1</span>
-      </a>
-      <a class="contact-card" href="https://www.linkedin.com/in/joao-aiub-ribeiro-6a6522212/?locale=en-US" target="_blank" rel="noopener">
-        <span class="contact-title">LinkedIn<span class="arrow">↗︎</span></span>
-        <span class="contact-meta">in/joao-aiub-ribeiro</span>
-      </a>
-      <a class="contact-card" href="https://instagram.com/joao_aiub" target="_blank" rel="noopener">
-        <span class="contact-title">Instagram<span class="arrow">↗︎</span></span>
-        <span class="contact-meta">@joao_aiub</span>
-      </a>
-      <a class="contact-card" href="#top">
-        <span class="contact-title">Site<span class="arrow">↗︎</span></span>
-        <span class="contact-meta">aiub.com.br</span>
-      </a>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <a class="contact-title" href="mailto:joaoribeiroaiub@gmail.com">E-mail<span class="arrow" aria-hidden="true">↗</span></a>
+          <div class="contact-foot"><span>joaoribeiroaiub@gmail.com</span><button type="button" class="copy-btn" data-copy="joaoribeiroaiub@gmail.com" data-copied="Copied">Copy</button></div>
+        </div>
+        <div class="contact-card">
+          <a class="contact-title" href="https://github.com/aiub1" target="_blank" rel="noopener">GitHub<span class="arrow" aria-hidden="true">↗</span></a>
+          <div class="contact-foot"><span>github.com/aiub1</span></div>
+        </div>
+        <div class="contact-card">
+          <a class="contact-title" href="https://www.linkedin.com/in/joao-aiub-ribeiro-6a6522212/?locale=en-US" target="_blank" rel="noopener">LinkedIn<span class="arrow" aria-hidden="true">↗</span></a>
+          <div class="contact-foot"><span>in/joao-aiub-ribeiro</span></div>
+        </div>
+        <div class="contact-card">
+          <a class="contact-title" href="https://instagram.com/joao_aiub" target="_blank" rel="noopener">Instagram<span class="arrow" aria-hidden="true">↗</span></a>
+          <div class="contact-foot"><span>@joao_aiub</span><button type="button" class="copy-btn" data-copy="@joao_aiub" data-copied="Copied">Copy</button></div>
+        </div>
+      </div>
     </div>
   </section>
 
 </main>
 
-<footer class="footer">
-  <span>Handcrafted · <span id="year"></span> · <a class="footer-mail" href="mailto:joaoribeiroaiub@gmail.com">joaoribeiroaiub@gmail.com</a></span>
-  <span class="footer-sig">João Aiub Ribeiro · personal profile</span>
-</footer>
+<div data-theme="paper">
+  <footer class="site-footer wrap mono">
+    <span>Handcrafted · <span data-year></span> · <a class="footer-mail" href="mailto:joaoribeiroaiub@gmail.com">joaoribeiroaiub@gmail.com</a></span>
+    <span class="footer-sig">João Aiub Ribeiro · personal profile</span>
+  </footer>
+</div>
 
 <script src="script.js"></script>
 </body>
