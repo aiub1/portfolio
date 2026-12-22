@@ -3,13 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* Home opens in the visitor's language: saved choice first, then the browser's. Direct links to pt.html are never redirected. */
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("lang"); } catch (_) {}
+  var fromSite = document.referrer.indexOf(location.origin + "/") === 0;
+  if (!saved && fromSite) return;
+  var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
+  var device = "en";
+  for (var i = 0; i < list.length; i++) {
+    var code = list[i].slice(0, 2).toLowerCase();
+    if (code === "pt" || code === "en") { device = code; break; }
+  }
+  if ((saved || device) !== "pt") return;
+  try { sessionStorage.setItem("ref", document.referrer); } catch (_) {}
+  location.replace("pt.html" + location.search + location.hash);
+})();
+</script>
 <title>João Aiub Ribeiro — Full Stack Developer</title>
 <meta name="description" content="Portfolio of João Aiub Ribeiro, Full Stack Developer with a backend focus, working with Node.js, TypeScript, NestJS, SQL and LLM/RAG.">
 <meta name="theme-color" content="#0E0D0B">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="alternate" hreflang="pt-BR" href="pt.html">
+<link rel="alternate" hreflang="en" href="https://aiub.com.br/">
+<link rel="alternate" hreflang="pt-BR" href="https://aiub.com.br/pt.html">
+<link rel="alternate" hreflang="x-default" href="https://aiub.com.br/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -30,7 +50,7 @@
     <div class="lang-switch mono">
       <span aria-current="true">EN</span>
       <span class="lang-sep" aria-hidden="true">/</span>
-      <a href="pt.html" hreflang="pt-BR" lang="pt-BR">PT-BR</a>
+      <a href="pt.html" hreflang="pt-BR" lang="pt-BR" data-lang="pt">PT-BR</a>
     </div>
   </div>
 </header>
@@ -78,6 +98,7 @@
         </div>
         <div class="hero-actions">
           <a class="btn btn-solid" href="#work">See the work <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-outline" href="assets/cv/joao-aiub-ribeiro-resume.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-en-hero">Résumé <span class="arrow" aria-hidden="true">↗</span></a>
           <a class="btn btn-outline" href="https://www.linkedin.com/in/joao-aiub-ribeiro-6a6522212/?locale=en-US" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
@@ -254,11 +275,11 @@
       <div class="stack-grid">
         <div class="card">
           <h3 class="card-label">Languages</h3>
-          <div class="tags"><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">SQL / T-SQL</span><span class="tag">Python</span><span class="tag">Go</span><span class="tag">PHP</span></div>
+          <div class="tags"><span class="tag">TypeScript</span><span class="tag">C#</span><span class="tag">JavaScript</span><span class="tag">SQL / T-SQL</span><span class="tag">Python</span><span class="tag">Go</span><span class="tag">PHP</span></div>
         </div>
         <div class="card">
           <h3 class="card-label">Frameworks</h3>
-          <div class="tags"><span class="tag">Node.js</span><span class="tag">NestJS</span><span class="tag">AdonisJS</span><span class="tag">Express.js</span><span class="tag">Prisma</span><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">FastAPI</span></div>
+          <div class="tags"><span class="tag">Node.js</span><span class="tag">NestJS</span><span class="tag">AdonisJS</span><span class="tag">.NET</span><span class="tag">Express.js</span><span class="tag">Prisma</span><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">FastAPI</span></div>
         </div>
         <div class="card">
           <h3 class="card-label">Databases</h3>
@@ -278,7 +299,7 @@
         </div>
         <div class="card">
           <h3 class="card-label">Learning</h3>
-          <p class="card-text">C#, .NET, Java</p>
+          <p class="card-text">Java</p>
         </div>
         <div class="card">
           <h3 class="card-label">Focus</h3>
@@ -300,11 +321,11 @@
           <h3 class="card-label">Education</h3>
           <div class="edu-item">
             <p class="edu-title">Postgraduate, Data Science</p>
-            <p class="edu-meta">2025 – 2026</p>
+            <p class="edu-meta">UniAmérica Descomplica · 2026</p>
           </div>
           <div class="edu-item">
             <p class="edu-title">BSc, Software Engineering</p>
-            <p class="edu-meta">Faculdade da Indústria Afonso Pena · 2022 – 2025</p>
+            <p class="edu-meta">UniSenai (formerly Faculdade da Indústria) · 2022 – 2025</p>
           </div>
           <div class="edu-item">
             <p class="edu-title">Technical, Systems Development</p>
@@ -352,6 +373,10 @@
         <div class="contact-card">
           <a class="contact-title" href="https://instagram.com/joao_aiub" target="_blank" rel="noopener">Instagram<span class="arrow" aria-hidden="true">↗</span></a>
           <div class="contact-foot"><span>@joao_aiub</span><button type="button" class="copy-btn" data-copy="@joao_aiub" data-copied="Copied">Copy</button></div>
+        </div>
+        <div class="contact-card contact-card-wide">
+          <a class="contact-title" href="assets/cv/joao-aiub-ribeiro-resume.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-en-contact">Résumé<span class="arrow" aria-hidden="true">↗</span></a>
+          <div class="contact-foot"><span>PDF · English</span><a class="copy-btn" href="assets/cv/joao-aiub-ribeiro-curriculo.pdf" hreflang="pt-BR" lang="pt-BR" target="_blank" rel="noopener" data-goatcounter-click="cv-pt-contact">Versão em português</a></div>
         </div>
       </div>
     </div>
